@@ -166,38 +166,24 @@ description: "Fully passive flapping-foil hydrokinetic turbines, biomimetic caud
           <p>
             Two laboratories can measure the thrust of the same thruster and disagree,
             and usually the disagreement is procedural rather than physical: a
-            different mounting stiffness, a different settling time, a different
-            definition of the averaging window. That is tolerable inside one group and
-            useless the moment a number is supposed to support a comparison between
-            vehicles.
+            different settling time, a different definition of the averaging window.
+            That is tolerable inside one group and useless the moment a number has to
+            support a comparison between vehicles.
           </p>
           <p>
             Within the KIOST programme on integrated performance test and evaluation
-            for marine unmanned systems, I work on the propulsion side: building the
-            test environment, writing the measurement procedure, and checking that it
-            holds up: repeatability across runs, traceability from raw signal to
-            reported figure, and an explicit uncertainty statement rather than an
-            implied one. Part of the output is draft group standards, which forces the
-            procedure to be specified tightly enough that someone else can execute it.
-          </p>
-
-          <p>
-            A procedure written for a facility has to be checked against something
-            whose answer is already known. Five flat discs were measured in the small
-            circulating water channel and compared with the drag coefficient the
-            literature reports for a disc normal to the flow, 1.12 to 1.19. The
-            measured coefficient rises with blockage and leaves the acceptance band
-            above a blockage ratio near two percent. Applying Maskell's blockage
-            correction with its published factor returns the four larger discs to the
-            literature range, up to a blockage ratio of 3.5 percent, so the constraint
-            belongs in the correction rather than in a cap on blockage.
+            for marine unmanned systems, I work on the propulsion side, writing the
+            measurement procedure and the draft group standards that go with it. A
+            procedure has to end in a verdict, pass or fail against a stated criterion,
+            so it is checked in the small circulating water channel against reference
+            specimens whose drag coefficient the literature already fixes.
           </p>
 
           <figure class="figure">
             <img src="{{ site.baseurl }}/assets/img/disc-blockage.webp"
-                 alt="A disc mounted on a sting in the small circulating water channel, the four disc diameters drawn to scale, and the drag coefficient plotted against blockage ratio, as measured and after Maskell's blockage correction."
+                 alt="A reference disc on a sting in the small circulating water channel, the disc diameters drawn to scale, and the drag coefficient of each disc plotted against blockage ratio with the pass and fail limit marked."
                  width="1400" height="596">
-            <figcaption>A disc on the sting in the small circulating water channel, the four disc diameters to scale, and the drag coefficient against blockage ratio over 0.30 to 0.52 m/s. Open markers are measured, filled markers carry Maskell's blockage correction with its published factor of 2.5. The shaded band is the range reported in the literature, 1.12 to 1.19, and the dashed line is the upper acceptance limit of the draft procedure. Bars are the standard deviation of three repeats. The 40 mm disc is omitted because the support carried 78 percent of its measured force.</figcaption>
+            <figcaption>A reference specimen on the sting in the small circulating water channel, the disc diameters to scale, and the drag coefficient measured for each one. The shaded band is the range reported in the literature and the dashed line is the limit the procedure judges against, pass below it and fail above. Open markers are measured and filled markers carry a blockage correction. Bars are the standard deviation of three repeats.</figcaption>
           </figure>
         </div>
       </div>
