@@ -666,7 +666,7 @@ footer {
   font-weight: 700;
 }
 
-/* Interior page header — quieter than the home hero */
+/* Interior page header, quieter than the home hero */
 .page-head {
   padding: 66px 0 52px;
   border-bottom: 1px solid var(--black);
@@ -722,7 +722,7 @@ footer {
   font-size: 0.94rem;
 }
 
-/* Key results — editorial figures, not a dashboard */
+/* Key results: editorial figures, not a dashboard */
 .metrics {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -767,6 +767,7 @@ footer {
 
 /* Section figures: same measure as the body paragraphs above them */
 #turbines .figure,
+#propulsion .figure,
 #evaluation .figure {
   max-width: 62ch;
   font-size: 1.05rem;
@@ -864,7 +865,7 @@ footer {
 }
 
 /* ---------------------------------------------------------------
-   Home — a single landing card, no scrolling content
+   Home: a single landing card, no scrolling content
    --------------------------------------------------------------- */
 
 .page-home header {
@@ -933,7 +934,7 @@ footer {
   margin-top: 16px;
 }
 
-/* Section links — spelled out, never icons */
+/* Section links: spelled out, never icons */
 .card-links {
   display: flex;
   flex-wrap: wrap;
