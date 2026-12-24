@@ -121,14 +121,16 @@ description: "Fully passive flapping-foil hydrokinetic turbines, biomimetic caud
             the rest of the vehicle has to absorb in return.
           </p>
           <p>
-            I designed an apparatus that lets a caudal fin move in several degrees of
-            freedom inside a circulating water channel while thrust, side force and
-            yaw moment are recorded together. The part that interests me most is the
-            recoil: a body-and-caudal-fin stroke is asymmetric in time, so the hull
-            experiences a periodic yaw disturbance that scales with the thrust you are
-            trying to produce. Characterising that at close to operational scale, not
-            at the small-model scale where most of the published work sits, is what
-            the current campaign is for.
+            I designed an apparatus that drives a caudal fin in several degrees of
+            freedom inside a circulating water channel, with the hull either locked or
+            free to yaw about a single axis, while thrust, side force and yaw moment
+            are recorded together. The part that interests me most is the recoil: the
+            lateral reaction from the tail acts away from the hull's yaw axis, so a
+            hull that is free to turn swings against the stroke, and the two end up
+            out of phase. Whether that one axis is released or locked is the
+            comparison the current campaign is built around, at close to operational
+            scale rather than the small-model scale where most of the published work
+            sits.
           </p>
           <p>
             Two parts of this work were presented at the APS Division of Fluid Dynamics
@@ -137,8 +139,10 @@ description: "Fully passive flapping-foil hydrokinetic turbines, biomimetic caud
           </p>
 
           <figure class="figure">
-            <div class="figure-placeholder">Caudal-fin apparatus and tail kinematics</div>
-            <figcaption>To be added shortly.</figcaption>
+            <img src="{{ site.baseurl }}/assets/video/caudal-fin-recoil.gif"
+                 alt="Animated top view of a hull and caudal fin. The tail is driven from side to side while the hull yaws against it, with gauges and a phase plot below."
+                 width="1312" height="563">
+            <figcaption>How the hull and the tail move against each other, seen from above. The tail is driven, the hull is free to yaw about one axis, and the two are out of phase, so the hull yaws while it is being pushed forward. The loop is a prescribed sinusoid, not measured data, and the amplitudes and the phase are illustrative.</figcaption>
           </figure>
 
           <div class="related">
@@ -177,11 +181,23 @@ description: "Fully passive flapping-foil hydrokinetic turbines, biomimetic caud
             procedure to be specified tightly enough that someone else can execute it.
           </p>
 
+          <p>
+            A procedure written for a facility has to be checked against something
+            whose answer is already known. Five flat discs were measured in the small
+            circulating water channel and compared with the drag coefficient the
+            literature reports for a disc normal to the flow, 1.12 to 1.19. The
+            measured coefficient rises with blockage and leaves the acceptance band
+            above a blockage ratio near two percent. Applying Maskell's blockage
+            correction with its published factor returns the four larger discs to the
+            literature range, up to a blockage ratio of 3.5 percent, so the constraint
+            belongs in the correction rather than in a cap on blockage.
+          </p>
+
           <figure class="figure">
-            <img src="{{ site.baseurl }}/assets/img/test-evaluation.webp"
-                 alt="Thruster test bench in a small circulating water channel, with measured thrust and thrust coefficient plotted against rotational speed alongside reference data."
-                 width="1400" height="720">
-            <figcaption>The thruster test bench in the small circulating water channel, and the thrust and thrust coefficient it measured against the manufacturer's published data. The upper branch in each panel is forward thrust, the lower reverse.</figcaption>
+            <img src="{{ site.baseurl }}/assets/img/disc-blockage.webp"
+                 alt="A disc mounted on a sting in the small circulating water channel, the four disc diameters drawn to scale, and the drag coefficient plotted against blockage ratio, as measured and after Maskell's blockage correction."
+                 width="1400" height="596">
+            <figcaption>A disc on the sting in the small circulating water channel, the four disc diameters to scale, and the drag coefficient against blockage ratio over 0.30 to 0.52 m/s. Open markers are measured, filled markers carry Maskell's blockage correction with its published factor of 2.5. The shaded band is the range reported in the literature, 1.12 to 1.19, and the dashed line is the upper acceptance limit of the draft procedure. Bars are the standard deviation of three repeats. The 40 mm disc is omitted because the support carried 78 percent of its measured force.</figcaption>
           </figure>
         </div>
       </div>
